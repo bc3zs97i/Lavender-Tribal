@@ -1,7 +1,7 @@
 
 {
   "name": "Lavender Tribal",
-  "description": "Thème violet lavande pour Endcord Mobile",
+  "description": "Lavender Tribal - Purple text edition",
   "authors": [
     {
       "name": "Maxence"
@@ -9,15 +9,26 @@
   ],
   "spec": 2,
   "semanticColors": {
-    "HEADER_PRIMARY": ["#382044", "#382044", "#382044"],
-    "HEADER_SECONDARY": ["#563B68", "#563B68", "#563B68"],
-    "TEXT_NORMAL": ["#382044", "#382044", "#382044"],
-    "TEXT_MUTED": ["#725A80", "#725A80", "#725A80"],
-    "TEXT_LINK": ["#70449A", "#70449A", "#70449A"],
-    "INTERACTIVE_NORMAL": ["#563B68", "#563B68", "#563B68"],
-    "INTERACTIVE_HOVER": ["#70449A", "#70449A", "#70449A"],
-    "INTERACTIVE_ACTIVE": ["#382044", "#382044", "#382044"],
-    "INTERACTIVE_MUTED": ["#725A80", "#725A80", "#725A80"],
+    "HEADER_PRIMARY": ["#C9A8F5", "#49345F", "#C9A8F5"],
+    "HEADER_SECONDARY": ["#B995E0", "#60447F", "#B995E0"],
+    "TEXT_NORMAL": ["#D7B5FF", "#49345F", "#D7B5FF"],
+    "TEXT_MUTED": ["#B995E0", "#725A80", "#B995E0"],
+    "TEXT_LINK": ["#D7B5FF", "#70449A", "#D7B5FF"],
+    "INTERACTIVE_NORMAL": ["#C9A8F5", "#60447F", "#C9A8F5"],
+    "INTERACTIVE_HOVER": ["#E1C9FF", "#70449A", "#E1C9FF"],
+    "INTERACTIVE_ACTIVE": ["#F0DEFF", "#382044", "#F0DEFF"],
+    "INTERACTIVE_MUTED": ["#806C96", "#A58DBD", "#806C96"],
+    "CHANNELS_DEFAULT": ["#C9A8F5", "#60447F", "#C9A8F5"],
+    "CHANNEL_ICON": ["#D7B5FF", "#70449A", "#D7B5FF"],
+    "TEXT_DEFAULT": ["#D7B5FF", "#49345F", "#D7B5FF"],
+    "TEXT_PRIMARY": ["#D7B5FF", "#49345F", "#D7B5FF"],
+    "TEXT_SECONDARY": ["#B995E0", "#60447F", "#B995E0"],
+    "TEXT_TERTIARY": ["#A986D4", "#725A80", "#A986D4"],
+    "TEXT_DISABLED": ["#806C96", "#A58DBD", "#806C96"],
+    "TEXT_INVERTED": ["#382044", "#F5E9FF", "#382044"],
+    "TEXT_DANGER": ["#FF9DBB", "#C04470", "#FF9DBB"],
+    "TEXT_SUCCESS": ["#9DE0BD", "#347D58", "#9DE0BD"],
+    "TEXT_WARNING": ["#F3D28E", "#9A6B25", "#F3D28E"],
     "BACKGROUND_PRIMARY": ["#21172D", "#F5EFFB", "#100A18"],
     "BACKGROUND_SECONDARY": ["#291D38", "#EDE3F5", "#171020"],
     "BACKGROUND_SECONDARY_ALT": ["#342444", "#E5D8F0", "#21172D"],
@@ -32,8 +43,6 @@
     "BACKGROUND_MODIFIER_ACTIVE": ["#C9A8F533", "#49345F33", "#C9A8F533"],
     "BACKGROUND_MODIFIER_SELECTED": ["#C9A8F54D", "#49345F33", "#C9A8F54D"],
     "BACKGROUND_MODIFIER_ACCENT": ["#C9A8F533", "#49345F33", "#C9A8F533"],
-    "CHANNELS_DEFAULT": ["#563B68", "#563B68", "#563B68"],
-    "CHANNEL_ICON": ["#70449A", "#70449A", "#70449A"],
     "CHANNELTEXTAREA_BACKGROUND": ["#342444", "#E5D8F0", "#21172D"],
     "CHAT_BACKGROUND": ["#21172D", "#F5EFFB", "#100A18"],
     "KEYBOARD": ["#291D38", "#EDE3F5", "#171020"],
@@ -66,5 +75,3 @@
     "alpha": 0.9
   }
 }
-
-
